@@ -171,7 +171,10 @@ p {
 }
 ```
 ## OUTPUT
-![alt text](<Screenshot 2026-12-07 142317.png>)
-![alt text](<Screenshot 2026-12-07 142257.png>)
+<img width="959" height="470" alt="Screenshot 2026-12-07 142317 - Copy" src="https://github.com/user-attachments/assets/44a3cf38-e2df-4b84-871a-fcf7af6acb74" />
+
+<img width="950" height="467" alt="Screenshot 2026-12-07 142257" src="https://github.com/user-attachments/assets/ccfb6c86-c411-49d1-8847-2ee9b4d9f1e1" />
+
+
 ## RESULT
 The program for creating Image Carousel using React is executed successfully.
